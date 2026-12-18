@@ -18,9 +18,9 @@ experience:
     location: Berlin, Germany
     bullet_points:
       - Development of Adaptive AUTOSAR standard platform components for networking control units for infotainment and ADAS ECUs.
-      - Development of virtual environment for vehicle communication bus enabling simulation of signal service exchange between different ECUs.
-      - Designed and implemented high-performance RTL data-path pipelines over PCIe on Zynq Ultrascale+ MPSoC, optimizing data movement and system-level throughput through hardware-software co-design. 
-      - Acquisition and recording of raw data from sensors and Automotive ECU through PCIe/Thunderbolt interfaces for data recorder device.
+      - Architected and implemented an FPGA-based hardware packet capture appliance supporting real-time Ethernet acquisition, hardware timestamping and PCAP recording without CPU intervention in the packet data path.
+      - Integrated PCIe scatter-gather DMA using Xilinx PCIe stack, achieving hardware-accelerated data paths for Ethernet-to-Storage transfers.
+      - Implemented hardware packet processing, BRAM FIFOs, DRAM ring buffers, flow control, descriptor management and packet-loss accounting.
 
   - title: SYSTEM ENGINEER
     company_name: 1und1, IONOS
@@ -37,7 +37,8 @@ experience:
     dates: 07/2018 - 01/2019
     location: Hyderabad, India
     bullet_points:
-      - Managed the complete digital implementation flow (RTL → GDSII) for multiple tape-outs, gaining deep insight into micro-architectural details and the impact of hardware design decisions on software performance and compiler-visible behavior.
+      - Architected end-to-end SDR receive/transmit pipelines across both monolithic AMD Zynq UltraScale+ RFSoC (direct-RF sampling) and discrete Artix-7 FPGA + AD9361/ADC PCIe architectures.
+      - Implemented high-throughput, zero-copy PCIe DMA ring buffers (mmap()) and Linux kernel driver interfaces between FPGA endpoints and ARM64/x86 hosts, eliminating CPU polling bottlenecks for real-time wideband spectrum streaming.
   - title: SYSTEM ENGINEER
     company_name: Nvidia
     company_url: https://www.nvidia.com/
